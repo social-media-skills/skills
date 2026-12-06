@@ -15,6 +15,12 @@ doesn't generate or edit media.
 |---|---|---|---|---|
 | WoopSocial | Social publishing/scheduling + post analytics | OAuth + API key | Projects · Social Accounts · Posts (create/list/read/validate/delete, with lifetime post analytics) · Media · Webhooks · Health | `integrations/woopsocial.md` |
 
+## Organic-content research inputs
+
+| Tool | Domain | Auth | Capabilities | Guide |
+|---|---|---|---|---|
+| [SocialMediaScraper](https://socialmediascraper.org/) | Public social-content evidence, not publishing or account-owned analytics | Customer OAuth/API key; prepaid per-operation usage | Supported public profiles/posts/comments/transcripts; source-backed research; free MIT instruction workflows | [Connection and cost boundaries](integrations/socialmediascraper.md) |
+
 ## Image generation & editing
 
 | Tool | Skill | Capabilities | Guide |
