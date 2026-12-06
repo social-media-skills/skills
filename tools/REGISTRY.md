@@ -34,6 +34,7 @@ doesn't generate or edit media.
 | Runway | `runway` | **Control-grade** generation (Gen-4.5, 2–10s) · Aleph editing · references/consistency | `integrations/runway.md` |
 | HeyGen | `heygen` | **Avatar / talking-head** video · voice clone · localization | `integrations/heygen.md` |
 | Synthesia | `synthesia` | Enterprise avatar video (Express-2) · training/explainers · localization at scale | `integrations/synthesia.md` |
+| Giky API Visual Planner | [External restaurant ambience skill](https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-restaurant-social-loop) | Media model capability and cost checks before approved, prepaid generation | `integrations/giky-visual-planner.md` |
 
 *Router: the `ai-video` skill picks the right video tool for the brief.*
 
