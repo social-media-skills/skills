@@ -14,6 +14,7 @@ doesn't generate or edit media.
 | Tool | Domain | Auth | Capabilities | Guide |
 |---|---|---|---|---|
 | WoopSocial | Social publishing/scheduling + post analytics | OAuth + API key | Projects · Social Accounts · Posts (create/list/read/validate/delete, with lifetime post analytics) · Media · Webhooks · Health | `integrations/woopsocial.md` |
+| Postgale | Social publishing/scheduling + comment/DM replies, with server-side human approval | OAuth 2.1 (MCP) or API key | Accounts (connect/list/health) · Posts (create/schedule/validate/list/read) · Media upload · Comment and DM replies · Approvals (human-only) · Content rules · Pause switches · Audit log · Webhooks | `integrations/postgale.md` |
 
 ## Image generation & editing
 
