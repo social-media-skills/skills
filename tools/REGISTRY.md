@@ -53,6 +53,7 @@ doesn't generate or edit media.
 | Descript | `descript` | **Text-based** editing for talk content (podcasts, interviews, talking-head) · public API + MCP (2026 open beta) | `integrations/descript.md` |
 | OpusClip | `opus-clip` | AI clip-finding: long video → short-clip candidates | `integrations/opus-clip.md` |
 | Clipping + captions (multi-tool) | `captions-and-clipping` | Connection layer across Opus Clip, CapCut, Submagic | `integrations/clipping.md` |
+| FFmpeg | `captions-and-clipping` | Local, timestamp-based cuts, fixed crop/pad, approved subtitle burn-in and export inspection with ffprobe | `integrations/ffmpeg.md` |
 | Canva | `canva` | Brand-aware design at scale (editor · Sheets · Code · Video 2.0 · Affinity) | `integrations/canva.md` |
 
 ## Conventions every guide follows
