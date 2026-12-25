@@ -44,6 +44,9 @@ Shorts). One long video → ~10–30 native clips, each a real Short.
   ~5 min Pro / **~30 min Business+API max** — not for full podcasts).
 - **CapCut** — free manual editor (no AI detection); watch for watermark/commercial-asset limits. Deep
   edit craft: the **capcut** skill; master the long-form talk edit first in **descript**.
+- **FFmpeg** - local, repeatable cuts and exports for already selected timecodes and approved captions;
+  fixed crop or pad, not semantic clip detection or subject tracking. Connection and commands:
+  `tools/integrations/ffmpeg.md`. Review the whole output before handing it off.
 - Common pattern: **Opus Clip to cut → Submagic to caption → clean export.** Full landscape:
   `references/clipping-tools-2026.md`; selection + recipes: `references/clip-and-caption-recipes.md`.
 
