@@ -60,6 +60,10 @@ Pick by the image's **dominant requirement**:
 - **Search-grounded infographics** → `nano-banana`. **Brand-exact hex / open weights / license control** → `flux`.
 - **Vector/SVG** → Recraft. **Video** → `veo-3`.
 
+- **OpenAI Images API** - another option for original visuals or approved reference-image edits
+  when the user has an authorized API project and budget. Connection and request examples:
+  `tools/integrations/openai-images.md`. Otherwise, hand off a brief and prompt.
+
 When two fit, **say both work and pick by the deciding factor** — don't fake a winner. See
 `references/choosing-the-tool.md`.
 

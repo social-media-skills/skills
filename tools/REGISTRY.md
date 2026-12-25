@@ -22,6 +22,7 @@ doesn't generate or edit media.
 | Nano Banana (Gemini Image) | `nano-banana` | Text-to-image · legible in-image text · multi-image composition & brand consistency · editing · up to 4K · **SynthID watermark** | `integrations/nano-banana.md` |
 | Ideogram | `ideogram` | Best-in-class **legible in-image text** · bounding-box layout control · style references · editing | `integrations/ideogram.md` |
 | FLUX (Black Forest Labs) | `flux` | Photoreal generation · **in-context editing** · reference consistency · open + API variants | `integrations/flux.md` |
+| OpenAI Images API | `image-prompt` | Hosted prompt-to-image generation and approved image edits; model/quality/format selection; API usage metered | `integrations/openai-images.md` |
 | AI image editing (routing layer) | `ai-image-editing` | Task-first routing: inpainting · background removal · upscaling · expand · restoration | `integrations/ai-image-editing.md` |
 
 ## Video generation
